@@ -1,0 +1,6 @@
+{
+  "monte_carlo": {
+    "N": 10000,
+    "violations": 0
+  }
+}
